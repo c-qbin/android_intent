@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Android Intent 实验</string>
+    <string name="title_photo_picker">图片选择</string>
+    <string name="title_intent_toolbox">Intent 工具箱</string>
+</resources>
